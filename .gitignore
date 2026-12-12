@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+assets/ICONA.png
+assets/ICONB.png
